@@ -1,0 +1,285 @@
+ { "worldWidth": 1000,
+  "worldHeight": 1100,
+  "buildings":[
+  {
+    "id": "library",
+    "name": "图书馆",
+    "description": "校园的几何中心与标志性建筑，藏书丰富，是学术氛围最浓厚的地方。",
+    "purpose": "书籍借阅、学术研究与自主学习。",
+    "x": 455,
+    "y": 420,
+    "width": 90,
+    "height": 90
+  },
+  {
+    "id": "edu_bldg_1",
+    "name": "1教 (信仁楼)",
+    "description": "位于南大门轴线上的核心教学楼，主要承载大型基础课程。",
+    "purpose": "大班授课、学术讲座 。",
+    "x": 545,
+    "y": 790,
+    "width": 90,
+    "height": 65
+  },
+  {
+    "id": "edu_bldg_2",
+    "name": "2教 (信义楼)",
+    "description": "位于问鼎广场南侧的教学楼，环境安静。",
+    "purpose": "日常教学、小组讨论。",
+    "x": 355,
+    "y": 780,
+    "width": 90,
+    "height": 80
+  },
+  {
+    "id": "wending_square",
+    "name": "问鼎广场",
+    "description": "杭电的地标，校园主轴线上的核心公共空间，连接教学区与图书馆，是师生交流的热点区域。",
+    "purpose": "课余休息",
+    "x": 450,
+    "y": 660,
+    "width": 50,
+    "height": 50
+  },
+  {
+    "id": "edu_bldg_3",
+    "name": "3教 (信礼楼)",
+    "description": "位于主轴线东侧的教学设施，靠近月雅湖。",
+    "purpose": "专业课教学。",
+    "x": 545,
+    "y": 680,
+    "width": 90,
+    "height": 60
+  },
+  {
+    "id": "edu_bldg_4",
+    "name": "4教 (信智楼)",
+    "description": "位于问鼎广场西侧，主要用于专业教学办公。",
+    "purpose": "课程教学、学院办公。",
+    "x": 365,
+    "y": 640,
+    "width": 90,
+    "height": 50
+  },
+  {
+    "id": "edu_bldg_6",
+    "name": "6教 (信诚楼)",
+    "description": "中区核心教学楼之一，紧邻图书馆西侧草坪。",
+    "purpose": "公共课与基础实验教学。",
+    "x": 360,
+    "y": 520,
+    "width": 100,
+    "height": 60
+  },
+  {
+    "id": "edu_bldg_7",
+    "name": "7教 (信博楼)",
+    "description": "图书馆东侧的镜像教学楼，是东区学生上课的主战场。",
+    "purpose": "多媒体教学、学术报告。",
+    "x": 550,
+    "y": 520,
+    "width": 90,
+    "height": 75
+  },
+  {
+    "id": "edu_bldg_9",
+    "name": "9教 (力行楼)",
+    "description": "东侧教学区的核心楼宇，靠近东门。",
+    "purpose": "工科实验与专业教学。",
+    "x": 755,
+    "y": 680,
+    "width": 70,
+    "height": 40
+  },
+  {
+    "id": "edu_bldg_10",
+    "name": "10教 (笃学楼)",
+    "description": "东区平行分布的教学楼，学习氛围浓厚。",
+    "purpose": "基础课程教学。",
+    "x": 665,
+    "y": 680,
+    "width": 70,
+    "height": 40
+  },
+  {
+    "id": "edu_bldg_11",
+    "name": "11教 (求新楼)",
+    "description": "位于东操场南侧，主要承载理科与艺术类教学。",
+    "purpose": "专业实验、艺术教学。",
+    "x": 755,
+    "y": 610,
+    "width": 70,
+    "height": 40
+  },
+  {
+    "id": "edu_bldg_12",
+    "name": "12教 (守正楼)",
+    "description": "东侧教学区北首楼宇，环境优雅。",
+    "purpose": "人文社科类教学。",
+    "x": 665,
+    "y": 610,
+    "width": 70,
+    "height": 40
+  },
+  {
+    "id": "admin_bldg",
+    "name": "行政楼",
+    "description": "学校管理决策机构所在地，位于校内东南侧，毗邻休读园。",
+    "purpose": "校园日常运行管理与综合服务办理。",
+    "x": 320,
+    "y": 930,
+    "width": 100,
+    "height": 70
+  },
+  {
+    "id": "science_hall",
+    "name": "科技馆",
+    "description": "展示学校科研实力的窗口，内部设有成果展厅。",
+    "purpose": "科研成果展示、科技竞赛举办。",
+    "x": 710,
+    "y": 920,
+    "width": 110,
+    "height": 70
+  },
+  {
+    "id": "intl_center",
+    "name": "国际教育中心",
+    "description": "国际留学生教学与生活的区域，位于校园东南角。",
+    "purpose": "留学生管理、对外交流协作。",
+    "x": 815,
+    "y": 830,
+    "width": 100,
+    "height": 80
+  },
+  {
+    "id": "gym_main",
+    "name": "体育馆 (主馆)",
+    "description": "大型室内综合体育场馆，常用于承办大型体育赛事及毕业典礼。",
+    "purpose": "篮球比赛、大型集会、体质测试。",
+    "x": 170,
+    "y": 450,
+    "width": 100,
+    "height": 100
+  },
+  {
+    "id": "gym_sub",
+    "name": "体育馆副馆",
+    "description": "主体育馆的配套设施，提供更多样化的室内运动场地。",
+    "purpose": "乒乓球、跆拳道、形体训练。",
+    "x": 175,
+    "y": 520,
+    "width": 80,
+    "height": 30
+  },
+  {
+    "id": "swimming_pool",
+    "name": "游泳馆",
+    "description": "全天候室内温水游泳馆，水质清澈，设施完备。",
+    "purpose": "游泳教学、大众健身。",
+    "x": 110,
+    "y": 200,
+    "width": 30,
+    "height": 70
+  },
+  {
+    "id": "badminton_hall",
+    "name": "羽毛球馆",
+    "description": "专业的羽毛球运动场地，位于足球场与教学楼之间。",
+    "purpose": "羽毛球训练、课余运动。",
+    "x": 235,
+    "y": 600,
+    "width": 55,
+    "height": 90
+  },
+  {
+    "id": "student_center",
+    "name": "学生活动中心",
+    "description": "学生社团、校园媒体及各类学生组织聚集地，活力四射。",
+    "purpose": "社团活动、晚会排练、学生事务代办。",
+    "x": 675,
+    "y": 410,
+    "width": 100,
+    "height": 80
+  },
+  {
+    "id": "living_west",
+    "name": "21-22楼宿舍区",
+    "description": "生活区西北角的学生公寓，生活设施便捷。",
+    "purpose": "学生住宿、休闲生活。",
+    "x": 305,
+    "y": 175,
+    "width": 120,
+    "height": 80
+  },
+  {
+    "id": "living_center",
+    "name": "2-6楼宿舍区",
+    "description": "生活区核心地带，紧邻教学超市和洗衣店，生活极为便利。",
+    "purpose": "核心住宿区、校园微商圈。",
+    "x": 475,
+    "y": 255,
+    "width": 110,
+    "height": 90
+  },
+  {
+    "id": "living_east",
+    "name": "27-32楼宿舍区",
+    "description": "生活区东部楼群，靠近美食城和东门。",
+    "purpose": "学生住宿。",
+    "x": 630,
+    "y": 205,
+    "width": 60,
+    "height": 90
+  },
+  {
+    "id": "food_court",
+    "name": "美食城 (三餐厅)",
+    "description": "校内最受欢迎的就餐点之一，提供全国各地特色餐饮。",
+    "purpose": "餐饮服务、社交休憩。",
+    "x": 575,
+    "y": 300,
+    "width": 70,
+    "height": 60
+  },
+  {
+    "id": "south_gate",
+    "name": "南大门",
+    "description": "学校的正门，也是对外形象展示的重要门户。",
+    "purpose": "主入口进出、重大庆典入场。",
+    "x": 465,
+    "y": 990 ,
+    "width": 100,
+    "height": 60
+  },
+  {
+    "id": "east_gate",
+    "name": "东门",
+    "description": "靠近地铁站和学生生活区的侧门，人流量巨大。",
+    "purpose": "步行通勤、外卖取餐、地铁对接。",
+    "x": 875,
+    "y": 595,
+    "width": 60,
+    "height": 100
+  },
+  {
+    "id": "se_gate",
+    "name": "东南门",
+    "description": "靠近国际教育中心和酒店，是出入商业街的便捷通道。",
+    "purpose": "辅助进出、快递收发。",
+    "x": 815,
+    "y": 900,
+    "width": 100,
+    "height": 40
+  },
+  {
+    "id": "north_gate",
+    "name": "生活区北门",
+    "description": "生活区最北端的出入口，通往校外居民区和商业街。",
+    "purpose": "生活区通勤、校园北侧边界。",
+    "x": 460,
+    "y": 45,
+    "width": 100,
+    "height": 30   
+  }
+]
+ }
